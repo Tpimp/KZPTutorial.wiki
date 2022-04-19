@@ -33,7 +33,7 @@ Item {
 }
 ```
 ### ``` Add our animated image background.```
-* Add an [AnimatedImage](https://doc.qt.io/qt-5/qml-qtquick-animatedimage.html) item and set the ```source``` attribute to the bunny gamer asset
+1. Add an [AnimatedImage](https://doc.qt.io/qt-5/qml-qtquick-animatedimage.html) item and set the ```source``` attribute to the bunny gamer asset
 ```js
 import QtQuick 2.15
 Item {
@@ -46,15 +46,38 @@ Item {
     }
 }
 ```
-* Save your file and use Kraken Z Playground to try it out. Use ```Set Qml``` and select your file.
+2. Save your file and use Kraken Z Playground to try it out. Use ```Set Qml``` and select your file.
 ![image](https://user-images.githubusercontent.com/2994631/164104061-bfeefd0c-3c28-4de3-bdb9-d4e9e6152c60.png)
 
 **Oh no! Something went wrong!** In this case it is a missing image file. But I should let you know this [guide exists](https://github.com/ProtozeFOSS/KrakenZPlayground/wiki/Understanding-Qml-Errors) to help understand errors you might encounter as you build.
 
-* To fix the problem above download the [bunny]() and [penguin]() assets and include them in the project directory.
+3. To fix the problem above download the [bunny](https://github.com/Tpimp/KZPTutorial/raw/main/KZPTutorial/gamer_bunny.gif) and [penguin](https://github.com/Tpimp/KZPTutorial/raw/main/KZPTutorial/game_penguin.gif) assets and include them in the project directory.
    *  **Or find your own animations** 🧐
+4. Now use the "Reload" button in KZP to reload your program.
 
 ![Bunny_working](https://user-images.githubusercontent.com/2994631/164105357-068dfa26-3a9b-478e-8f54-32d2f7a4e610.gif)
 
-
+### ``` Adding a custom Qml Item (clock)```
+```js
+import QtQuick 2.15
+import "../../Clock/" as Wall
+Item {
+    id:rootItem
+    anchors.fill: parent
+    AnimatedImage{
+        anchors.fill: parent
+        source:"gamer_bunny.gif"
+        speed:.8
+    }
+    Wall.Clock{
+        rootItem.height:90
+        rootItem.width:90
+        anchors{
+            top:parent.top
+            left:parent.left
+            margins:80
+        }
+    }
+}
+```
 
