@@ -21,7 +21,7 @@ The [**Clock example**](https://github.com/ProtozeFOSS/KrakenZPlayground/tree/ma
 Open the previously downloaded or cloned [KZPBase](https://github.com/ProtozeFOSS/KZPBase) in your text editor (seen using Qt Creator below). Use the Kraken Z Playground application to ``` Set Qml ``` to the **KZPBase** _main.qml_.
 ![image](https://user-images.githubusercontent.com/2994631/163320771-db004740-37ee-4382-935b-28f5af47fbfb.png)
 
-``` Create our tutorial Qml root item.```
+### ``` Create our tutorial Qml root item.```
 1. Create your own directory in the top project directory KZPBase/_yourproject_
 2. In that directory create a Qml file (its just a text file ending with .qml) and name it what you want (tutorial.qml is used in the images).
 3. Add a root Item
@@ -32,7 +32,8 @@ Item {
     anchors.fill: parent
 }
 ```
-4. Add an [AnimatedImage](https://doc.qt.io/qt-5/qml-qtquick-animatedimage.html) item and set the ```source``` attribute to the bunny gamer asset
+### ``` Add our animated image background.```
+* Add an [AnimatedImage](https://doc.qt.io/qt-5/qml-qtquick-animatedimage.html) item and set the ```source``` attribute to the bunny gamer asset
 ```js
 import QtQuick 2.15
 Item {
@@ -45,12 +46,12 @@ Item {
     }
 }
 ```
-5. Save your file and use Kraken Z Playground to try it out. Use ```Set Qml``` and select your file.
+* Save your file and use Kraken Z Playground to try it out. Use ```Set Qml``` and select your file.
 ![image](https://user-images.githubusercontent.com/2994631/164104061-bfeefd0c-3c28-4de3-bdb9-d4e9e6152c60.png)
 
-### Oh no! Something went wrong! In this case it is a missing image file. But I should let you know this [guide exists](https://github.com/ProtozeFOSS/KrakenZPlayground/wiki/Understanding-Qml-Errors) to help understand errors you might encounter as you build.
+**Oh no! Something went wrong!** In this case it is a missing image file. But I should let you know this [guide exists](https://github.com/ProtozeFOSS/KrakenZPlayground/wiki/Understanding-Qml-Errors) to help understand errors you might encounter as you build.
 
-6. To fix the problem above download the [bunny]() and [penguin]() assets and include them in the project directory.
+* To fix the problem above download the [bunny]() and [penguin]() assets and include them in the project directory.
    *  **Or find your own animations** 🧐
 
 ![Bunny_working](https://user-images.githubusercontent.com/2994631/164105357-068dfa26-3a9b-478e-8f54-32d2f7a4e610.gif)
